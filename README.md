@@ -25,7 +25,7 @@ MAKEFUN_OUTPUT_DIR=.out node main.ts   # writes .out/entry.txt
 
 The program is deterministic: the Dec 7, 2026 market snapshot is frozen
 as text (see `drafts.md` for the sourced raw data and framework), and the
-program makes no network calls. The output text is 795 characters,
+program makes no network calls. The output text is 796 characters,
 inside the bounty's 800-character gate.
 
 ## Files

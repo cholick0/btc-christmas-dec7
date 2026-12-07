@@ -80,6 +80,8 @@ Scenarios:
 - v2-v5 (966 -> 844): cut scenario prose, kept every figure.
 - v6-v8 (819 -> 796): merged the opening sentences, tightened driver
   verbs, kept Glassnode attribution and the Dec 7 date anchor.
-- Final (795 chars + newline): three numbered drivers, explicit
+- Final (796 chars + newline): three numbered drivers, explicit
   invalidation both ways, ends on the call. ASCII only, so character
-  count equals byte count.
+  count equals byte count. Post-test revision: softened the positioning
+  claim to "forced selling looks spent" (an assumption, not a fact) and
+  sharpened the Fed driver to "2027 dots decide liquidity".
